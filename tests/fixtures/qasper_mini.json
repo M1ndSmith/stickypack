@@ -1,0 +1,117 @@
+{
+  "paper_mini": {
+    "title": "Sticky Packing of Prompt Prefixes",
+    "abstract": "We study billed prompt caches for multi-turn retrieval.",
+    "full_text": [
+      {
+        "section_name": "Introduction",
+        "paragraphs": [
+          "Prompt caches bill a write premium when the prefix bytes change.",
+          "Suffix RAG leaves retrieved paragraphs uncached on every turn.",
+          "Greedy restack reorders the working set by score each question.",
+          "FLOAT SELECTED: Figure 1. Cache hit rates across providers."
+        ]
+      }
+    ],
+    "qas": [
+      {
+        "question": "What happens when the prefix bytes change?",
+        "answers": [
+          {
+            "answer": {
+              "unanswerable": false,
+              "extractive_spans": ["write premium"],
+              "yes_no": null,
+              "free_form_answer": "",
+              "evidence": [
+                "Prompt caches bill a write premium when the prefix bytes change."
+              ],
+              "highlighted_evidence": []
+            }
+          }
+        ]
+      },
+      {
+        "question": "Where do retrieved paragraphs sit in suffix RAG?",
+        "answers": [
+          {
+            "answer": {
+              "unanswerable": false,
+              "extractive_spans": [],
+              "yes_no": null,
+              "free_form_answer": "",
+              "evidence": [
+                "Suffix RAG leaves retrieved paragraphs uncached on every turn."
+              ],
+              "highlighted_evidence": []
+            }
+          }
+        ]
+      },
+      {
+        "question": "What color is the dataset license?",
+        "answers": [
+          {
+            "answer": {
+              "unanswerable": true,
+              "extractive_spans": [],
+              "yes_no": null,
+              "free_form_answer": "",
+              "evidence": [],
+              "highlighted_evidence": []
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "paper_two": {
+    "title": "A Second Paper",
+    "abstract": "Unrelated corpus used to test session reset.",
+    "full_text": [
+      {
+        "section_name": "Body",
+        "paragraphs": [
+          "PAPER_TWO_ONLY_CHUNK is unique to the second paper.",
+          "Session reset must not keep the first paper working set."
+        ]
+      }
+    ],
+    "qas": [
+      {
+        "question": "What token is unique to the second paper?",
+        "answers": [
+          {
+            "answer": {
+              "unanswerable": false,
+              "extractive_spans": ["PAPER_TWO_ONLY_CHUNK"],
+              "yes_no": null,
+              "free_form_answer": "",
+              "evidence": [
+                "PAPER_TWO_ONLY_CHUNK is unique to the second paper."
+              ],
+              "highlighted_evidence": []
+            }
+          }
+        ]
+      },
+      {
+        "question": "What must session reset avoid?",
+        "answers": [
+          {
+            "answer": {
+              "unanswerable": false,
+              "extractive_spans": [],
+              "yes_no": null,
+              "free_form_answer": "",
+              "evidence": [
+                "Session reset must not keep the first paper working set."
+              ],
+              "highlighted_evidence": []
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

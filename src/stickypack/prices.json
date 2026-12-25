@@ -1,0 +1,104 @@
+{
+  "source_date": "2026-08-22",
+  "sources": {
+    "anthropic": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+    "openai": "https://platform.openai.com/docs/pricing",
+    "groq": "https://groq.com/pricing",
+    "nim": "https://docs.api.nvidia.com/nim/reference/llm-apis",
+    "ollama": "https://docs.ollama.com/api/openai-compatibility"
+  },
+  "providers": {
+    "anthropic": {
+      "default_cache_mode": "billed_prefix",
+      "models": {
+        "claude-sonnet-4-20250514": {
+          "input_per_mtok": 3.0,
+          "output_per_mtok": 15.0,
+          "cache_write_multiplier": 1.25,
+          "cache_read_multiplier": 0.1,
+          "ttl": "5m",
+          "min_cacheable_tokens": 1024,
+          "max_breakpoints": 4
+        },
+        "claude-3-5-haiku-20241022": {
+          "input_per_mtok": 0.8,
+          "output_per_mtok": 4.0,
+          "cache_write_multiplier": 1.25,
+          "cache_read_multiplier": 0.1,
+          "ttl": "5m",
+          "min_cacheable_tokens": 2048,
+          "max_breakpoints": 4
+        }
+      }
+    },
+    "openai": {
+      "default_cache_mode": "billed_prefix",
+      "models": {
+        "gpt-4o": {
+          "input_per_mtok": 2.5,
+          "output_per_mtok": 10.0,
+          "cache_write_multiplier": 1.0,
+          "cache_read_multiplier": 0.5,
+          "min_cacheable_tokens": 1024,
+          "max_breakpoints": 1
+        },
+        "gpt-4o-mini": {
+          "input_per_mtok": 0.15,
+          "output_per_mtok": 0.6,
+          "cache_write_multiplier": 1.0,
+          "cache_read_multiplier": 0.5,
+          "min_cacheable_tokens": 1024,
+          "max_breakpoints": 1
+        }
+      }
+    },
+    "groq": {
+      "default_cache_mode": "none",
+      "base_url": "https://api.groq.com/openai/v1",
+      "models": {
+        "llama-3.3-70b-versatile": {
+          "input_per_mtok": 0.59,
+          "output_per_mtok": 0.79,
+          "cache_write_multiplier": 1.0,
+          "cache_read_multiplier": 1.0,
+          "min_cacheable_tokens": 1024,
+          "max_breakpoints": 1,
+          "cache_mode": "none"
+        }
+      }
+    },
+    "nim": {
+      "default_cache_mode": "engine_prefix",
+      "base_url": "https://integrate.api.nvidia.com/v1",
+      "requires_override": true,
+      "models": {
+        "meta/llama-3.1-70b-instruct": {
+          "input_per_mtok": 0.0,
+          "output_per_mtok": 0.0,
+          "cache_write_multiplier": 1.0,
+          "cache_read_multiplier": 1.0,
+          "latency_usd_per_token": 0.0,
+          "min_cacheable_tokens": 256,
+          "max_breakpoints": 1,
+          "cache_mode": "engine_prefix"
+        }
+      }
+    },
+    "ollama": {
+      "default_cache_mode": "engine_prefix",
+      "base_url": "http://localhost:11434/v1",
+      "models": {
+        "llama3.2": {
+          "input_per_mtok": 0.0,
+          "output_per_mtok": 0.0,
+          "cache_write_multiplier": 1.0,
+          "cache_read_multiplier": 1.0,
+          "latency_usd_per_token": 0.0,
+          "min_cacheable_tokens": 256,
+          "max_breakpoints": 1,
+          "cache_mode": "engine_prefix"
+        }
+      }
+    }
+  }
+}
